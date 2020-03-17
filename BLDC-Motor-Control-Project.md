@@ -36,7 +36,7 @@ Part II: MCP on STM8 (+ DRV 8813?)  2/24/2020
 - intent to further utilize DRV8813EVAL as the power section. However, preliminary attempt to drive output channels unsuccessful, no activity from the device, so it may have been damaged. 
 - decision to go with discrete devices FETs etc. after all, and follow suitable DIY design (over a dozen discrete ICs to assemble, so drawback is lab time and skill needed to build the h/w). However upside is w/ adequate EE/tech skillset, working with transistor drivers should not be too difficult (hard to probe the insides of a VLSI chip!)
 
-* The PLAN
+# The PLAN
  - establish base support for timers, ADC, PWM, GPIO on MCU/platform see [MCP](https://github.com/gneidermeier/stm8_mcp). 
  - interim step is to build individual power channel to drive e.g. relay load to establish confidence w/ FET driver
  - hooked up some 1100kV drone BLDC motors and 30AMP ESC to measure PWM f=~6kHz, commutation switching rate from ~60 - 400 hz   (so RPM, right?)
