@@ -20,7 +20,8 @@ A client requests a quote for firmware to control an [exhaust gas recirculation 
 * eval boards don't always work like magic out of the box, and sometimes their suitability or other requirements are problematic to determine and surprising amount of uncertainty to justify the cost. However, a lot of the problem w/ prototyping discrete ICs these days is that SMDs aren't so easy to build in the lab on breadboards! Mostly for this reason, the eval board path is chosen vs. discrete components. 
 
 # MCU Platform discovery
-Part I: MCP on ARM (2/5/2020 - 2/21/2020)
+
+## MCP on SAME54 (ARM) (2/5/2020 - 2/21/2020)
 
 - purchased TI DRV8813 Eval. The DRV8813 provides the 3 1/2-bridge and FET drivers, simpler than building a circuit out of the discrete ICs? Was able to drive the 24V BLDC motor from the Moto kit running the pre-installed software on the application MCU (TMS430) resident on the DRV8813EVAL. TI does NOT provide source of their MC software. Thus begins the string of disappointments w/ the DRV8813EVAL.
 - Turns out that the TMS430 MCU on the DRV8813EVAL is AFAIK not "readily" programmable - to the un-initiated, the documentation of the process is not sufficient, requires a  complicated procedure of connecting TI SimpleLink eval board as debug bridge. 
@@ -28,13 +29,20 @@ Part I: MCP on ARM (2/5/2020 - 2/21/2020)
 - The TI DRV8813 Eval was modified (remove 9 SMD 0-ohm resistors) for external MCU interfacing (as advertised) and connected to the SAMe54 board and attempt to drive the 3 output channels. SAMe54 was destroyed (applied 24V power to motor and DRV8813Eval while MCU runnning).
 - roughly 2 weeks expended on SAMe54+DRV8813 platform.
 
-Part II: MCP on STM8 (+ DRV 8813?)  2/24/2020
+## MCP on STM8 (+ DRV 8813?)  2/24/2020
 - STM8: experience (GN, from previous projects) and availability (2 STM8 Discovery boards available) and suitability (multiple channels of PWM/Timers, ADC)
 - the SAMe54 had been challenging to the newbie - complexity (1000 page data sheet) and also uncertainty whether to use Atmel START and Studio, Microchip MPLAB-X (with MPLAB Harmony?) and in either IDE, option to program "register-direct" (no HAL).
 - the STM8 tools are spartan, but available, and all working in my computer environment w/ only a few hours and within a day able to demo some peripheral function of the device - decision to not replace SAMe54-XP and go with another platform/device is easy.
 - a couple weeks time to knock together a basic framework with peripheral support of PWM, Timers, ADC on the STM8/Discovery and build the "motor simulator" (LEDs).
 - intent to further utilize DRV8813EVAL as the power section. However, preliminary attempt to drive output channels unsuccessful, no activity from the device, so it may have been damaged. 
 - decision to go with discrete devices FETs etc. after all, and follow suitable DIY design (over a dozen discrete ICs to assemble, so drawback is lab time and skill needed to build the h/w). However upside is w/ adequate EE/tech skillset, working with transistor drivers should not be too difficult (hard to probe the insides of a VLSI chip!)
+
+## Working with hardware
+- MCP proto s/w on STM8 - drives PWM with e.g. 8kHz controllable by slide-pot
+- attempt to breadboard a single channel of 1/2H-b driver w/ IR2104
+- EE newb are u?? need to start w/ some simple experiment - LED driver, NPN transistor switch, then RC charge ckt.
+  In the course of this, learning NOT to omit connecting STM8 ground to "power-section" negative rail (bench p/s)
+
 
 # The PLAN
  - establish base support for timers, ADC, PWM, GPIO on MCU/platform see [MCP](https://github.com/gneidermeier/stm8_mcp). 
