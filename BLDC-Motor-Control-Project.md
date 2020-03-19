@@ -38,6 +38,7 @@ A client requests a quote for firmware to control an [exhaust gas recirculation 
 - decision to go with discrete devices FETs etc. after all, and follow suitable DIY design (over a dozen discrete ICs to assemble, so drawback is lab time and skill needed to build the h/w). However upside is w/ adequate EE/tech skillset, working with transistor drivers should not be too difficult (hard to probe the insides of a VLSI chip!)
 
 ## Working with hardware (3-16 ...
+DIY design for BLDC motor controller: based on MOSFET/IGBT driver IC (IR2104) and based on fairly standard application of 1/2 H-bridge driver (times 3 phases) employing bootstrap drive of hi-side N-channel FET
 - MCP proto s/w on STM8 - drives PWM with e.g. 8kHz controllable by slide-pot
 - attempt to breadboard a single channel of 1/2H-b driver w/ IR2104 (1/3 of BLDC): 
     https://www.instructables.com/id/DC-Motor-Driver-Using-Power-Mosfets-PWM-Controlled/
