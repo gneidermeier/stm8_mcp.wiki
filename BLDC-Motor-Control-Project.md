@@ -38,11 +38,13 @@ A client requests a quote for firmware to control an [exhaust gas recirculation 
 - decision to go with discrete devices FETs etc. after all, and follow suitable DIY design (over a dozen discrete ICs to assemble, so drawback is lab time and skill needed to build the h/w). However upside is w/ adequate EE/tech skillset, working with transistor drivers should not be too difficult (hard to probe the insides of a VLSI chip!)
 
 ## Working with hardware (3-16 ...
-DIY design for BLDC motor controller: based on MOSFET/IGBT driver IC (IR2104) and based on fairly standard application of 1/2 H-bridge driver (times 3 phases) employing bootstrap drive of hi-side N-channel FET
+BLDC motor controller [DIY design](https://simple-circuit.com/wp-content/uploads/2018/02/arduino-sensorless-bldc-motor-controller-ir2101.png) 
+ - based on MOSFET/IGBT driver IC (IR2104) and fairly standard application of 1/2 H-bridge driver (times 3 phases) employing bootstrap drive of hi-side N-channel FET
+Prototyping:
 - MCP proto s/w on STM8 - drives PWM with e.g. 8kHz controllable by slide-pot
 - attempt to breadboard a single channel of 1/2H-b driver w/ IR2104 (1/3 of BLDC): 
     https://www.instructables.com/id/DC-Motor-Driver-Using-Power-Mosfets-PWM-Controlled/
-- EE newb are u?? need to start w/ some simple experiment - LED driver, NPN transistor switch, then RC charge ckt.
+- EE newb u r judging by burnt smell from your desk?? need to start w/ some simple experiment - LED driver, NPN transistor switch, then RC charge ckt.
   In the course of this, learning NOT to omit connecting STM8 ground to "power-section" negative rail (bench p/s)
 - 3/18: 1/2 H-b driver works (PWM 12v inc. bulb!)
 
