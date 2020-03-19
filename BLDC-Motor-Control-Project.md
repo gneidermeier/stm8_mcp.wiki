@@ -40,6 +40,7 @@ A client requests a quote for firmware to control an [exhaust gas recirculation 
 ## Working with hardware (3-16 ...
 BLDC motor controller [DIY design](https://simple-circuit.com/wp-content/uploads/2018/02/arduino-sensorless-bldc-motor-controller-ir2101.png) 
  - based on MOSFET/IGBT driver IC (IR2104) and fairly standard application of 1/2 H-bridge driver (times 3 phases) employing bootstrap drive of hi-side N-channel FET
+
 Prototyping:
 - MCP proto s/w on STM8 - drives PWM with e.g. 8kHz controllable by slide-pot
 - attempt to breadboard a single channel of 1/2H-b driver w/ IR2104 (1/3 of BLDC): 
