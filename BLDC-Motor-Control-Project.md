@@ -48,6 +48,8 @@ Prototyping:
 - EE newb u r judging by burnt smell from your desk?? need to start w/ some simple experiment - LED driver, NPN transistor switch, then RC charge ckt.
   In the course of this, learning NOT to omit connecting STM8 ground to "power-section" negative rail (bench p/s)
 - 3/18: 1/2 H-b driver works (PWM 12v inc. bulb!)
+- 3/19: another 1/2 H-b driver ... drive a LED (note connect 1/2Hb output to LED cathod thru R (a lo-side driver)
+- 3/20: 3rd 1/2Hb working on brdbd (should have bought a new BB) ... try lo-side only (bottom FET)  drive LED (works, but looks like a RC circuit charge ... hmmm). Another test is check output voltage on LO and Vcc/Gnd on LI
 
 
 # The PLAN
