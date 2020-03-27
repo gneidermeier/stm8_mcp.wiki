@@ -50,6 +50,16 @@ Prototyping:
 - 3/18: 1/2 H-b driver works (PWM 12v inc. bulb!)
 - 3/19: another 1/2 H-b driver ... drive a LED (note connect 1/2Hb output to LED cathod thru R (a lo-side driver)
 - 3/20: 3rd 1/2Hb working on brdbd (should have bought a new BB) ... try lo-side only (bottom FET)  drive LED (works, but looks like a RC circuit charge ... hmmm). Another test is check output voltage on LO and Vcc/Gnd on LI
+        2nd STM8-d seems PA3 and PD3 are NG ... these are TIM2 PWM channels
+- 3/23,4,5: setting up offsite lab and 2 replacement STM8d arrive 3-23. 
+- 3/25: enable lines need to be brought over to /SD inputs of IR2104 and show on scpe the separate phases.
+        start bulding up another breadboard . P  
+- 3/26: whats up w/ PE1 & PE2 outputs ?? ... builtup 1 leg of 3 -phase w/ new breadboard
+- 3/27: build leg2 & 3 on new breadboard. how I lose 1 IR2104 grrr 
+        each IR2104 /SD pin(s) are driven by "Commutation" output and can show this on the scope.
+        Those "phase-enables" eventually to be timed by the b-emf input. For now, are ctrld by a pot. 
+        Doesn't need 3 separate PWM timers channels AFAIK if just pulling /SD low is adequate to turn the phase off.
+![The Prototype](images/cover.png)
 
 
 # The PLAN
@@ -57,6 +67,11 @@ Prototyping:
  - interim step is to build individual power channel to drive e.g. relay load to establish confidence w/ FET driver
  - hooked up some 1100kV drone BLDC motors and 30AMP ESC to measure PWM f=~6kHz, commutation switching rate from ~60 - 400 hz   (so RPM, right?)
  - transition the "simulator" circuit+s/w to an open-loop BLDC
+ - OL BLDC to have 2  manual adjustment pots 
+   1) adjusts the DC of a 8Khz PWM
+   2) adjusts rate of commutation for the 3 enables on each phase (/SD of IR2104) 
+    manual adjustment of 2 pots to get a fixed  initial values of parameters to use at motor startup 
+   
  - "sensorless" applications start up open-loop (at low RPM) while spinning up to a state where b-EMF measure is established.
  - sensorless: use back-EMF for phase-timing, this is suitable for low static loads such as airplane propellers.
  - "sensored" application: motors for hi load application would have built-in position sensor or encoder which would be measured instead of the b-EMF.
