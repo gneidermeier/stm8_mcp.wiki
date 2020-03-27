@@ -60,7 +60,7 @@ Prototyping:
         Those "phase-enables" eventually to be timed by the b-emf input. For now, are ctrld by a pot. 
         Doesn't need 3 separate PWM timers channels AFAIK if just pulling /SD low is adequate to turn the phase off.
 ![The Prototype](images/cover.png)
-![3 phase waveform](3phase.jpg)
+![3 phase waveform](3phase.png)
 
 # The PLAN
  - establish base support for timers, ADC, PWM, GPIO on MCU/platform see [MCP](https://github.com/gneidermeier/stm8_mcp). 
