@@ -61,7 +61,7 @@ Prototyping:
         Doesn't need 3 separate PWM timers channels AFAIK if just pulling /SD low is adequate to turn the phase off.
 - 3/30: add UART2 .
 - 3/31: write an itoa() and finally get back to work on multi-channel ADC scan
-- 
+- 4/1:  wiring/resistors for b-EMF and virtual neutral network
 
 ![The Prototype](images/cover.png)
 ![3 phase waveform](images/3phase.jpg)
