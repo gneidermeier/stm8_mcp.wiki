@@ -62,6 +62,13 @@ Prototyping:
 - 3/30: add UART2 .
 - 3/31: write an itoa() and finally get back to work on multi-channel ADC scan
 - 4/1:  wiring/resistors for b-EMF and virtual neutral network
+- 4/2:  ref. project used both LM339 and comparator function of Arduino. Timing of AINput b-emF. 
+        With multi-channel ADC scan working (trigger on 5mS) look at if AIN need to sync w/ PWM for b-EMF z.c. detect.
+        Moved the IR2101 enables to C5, C7, and G1 on ST8-d CN2 pin 6,8,12 so 3 leads can go in one connector shell ;)
+        Also this is to expose PC2 which is TIM1 CH2 output. 
+- 4/3:  I screwed up , should have bought IR2101pbf instead of IR2104  
+        (IR2101 are independent high and low side referenced output channels.)
+        So you would PWM the gate of alternately hi or lo side but each FET should be fully off when the other is active.
 
 ![The Prototype](images/cover.png)
 ![3 phase waveform](images/3phase.jpg)
