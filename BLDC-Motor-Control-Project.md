@@ -69,6 +69,9 @@ Prototyping:
 - 4/3:  I screwed up , should have bought IR2101pbf instead of IR2104  
         (IR2101 are independent high and low side referenced output channels.)
         So you would PWM the gate of alternately hi or lo side but each FET should be fully off when the other is active.
+- 4/6: first time connect tail-motor ... click and whistle but no spin (it was probably a bad motor)
+       Also there is a problem w/ "4/3 software" (comm. pot turn too far and resets micro?)
+       To try 10000kV motor ... 
 
 ![The Prototype](images/cover.png)
 ![3 phase waveform](images/3phase.jpg)
