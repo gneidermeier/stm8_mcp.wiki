@@ -72,6 +72,9 @@ Prototyping:
 - 4/6: first time connect tail-motor ... click and whistle but no spin (it was probably a bad motor)
        Also there is a problem w/ "4/3 software" (comm. pot turn too far and resets micro?)
        To try 10000kV motor ... 
+- 4/7: ckt turns the kv11000 motor if I dial the commutation in on the pot. Checkin update code.
+       Check out the kv11000 motor on the actual heli ESC, on scope. Hold scope ground to batter (-). Need better conn.
+       
 
 ![The Prototype](images/cover.png)
 ![3 phase waveform](images/3phase.jpg)
