@@ -74,7 +74,8 @@ Prototyping:
        To try 10000kV motor ... 
 - 4/7: ckt turns the kv11000 motor if I dial the commutation in on the pot. Checkin update code.
        Check out the kv11000 motor on the actual heli ESC, on scope. Hold scope ground to batter (-). Need better conn.
-       
+- 4/8: analyze Heli ESC. , scope screen shots.
+       Try to get switch rate to range of 200-800 Hz .... blew a couple caps!       
 
 ![The Prototype](images/cover.png)
 ![3 phase waveform](images/3phase.jpg)
