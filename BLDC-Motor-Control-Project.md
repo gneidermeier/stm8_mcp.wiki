@@ -76,7 +76,14 @@ Prototyping:
        Check out the kv11000 motor on the actual heli ESC, on scope. Hold scope ground to batter (-). Need better conn.
 - 4/8: analyze Heli ESC. , scope screen shots.
        Try to get switch rate to range of 200-800 Hz .... blew a couple caps!  
-       Worked out getting a switch rate in more useful range of ~55Hz to ~900 Hz (at least motor still buzz after blow 2 caps!) 
+       Worked out getting a switch rate in more useful range of ~55Hz to ~900 Hz 
+- 4/9: review comm. sequence, PWM rate should be at least 10x intended highest RPM 
+       Finally understand motor pole-slot (thanks to Calculator!)
+       Finally understand back-emf/current/voltage relationship ... zero-cross line MPS diagram had confused me - line
+        of b-emf showing 30degree offset of b-emf w/ reference to Hall Eff. signal which would be coincident w/ FET turn-on/turn-off
+       Definately worth looking at:
+         http://fab.cba.mit.edu/classes/865.18/motion/brushless/index.html
+       ... and finally ... un-F my output routine?
 
 ![The Prototype](images/cover.png)
 ![3 phase waveform](images/3phase.jpg)
