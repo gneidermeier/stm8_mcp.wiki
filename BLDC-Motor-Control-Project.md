@@ -89,7 +89,8 @@ Prototyping:
 - 4/11: iD10t error ... motor appear to be turning way better but blew out 10uF doing "speed/comm" adjust. 
         too small (15v?) probably should be using the 50v cap.
         Seems to have taken out the output pins of another STM8-d
-
+- 4/12: finish wiring up another BB ckt ... waveforms look good. Took pics.
+        Reconnect the "old" BB (the one where the caps blew) and it appears working coorectly.
 
 ![The Prototype](images/cover.png)
 ![3 phase waveform](images/3phase.jpg)
