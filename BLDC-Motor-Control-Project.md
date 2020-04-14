@@ -84,6 +84,12 @@ Prototyping:
        Definately worth looking at:
          http://fab.cba.mit.edu/classes/865.18/motion/brushless/index.html
        ... and finally ... un-F my output routine?
+- 4/10: funky probes?
+        start rebuilding ckt on another BB.
+- 4/11: iD10t error ... motor appear to be turning way better but blew out 10uF doing "speed/comm" adjust. 
+        too small (15v?) probably should be using the 50v cap.
+        Seems to have taken out the output pins of another STM8-d
+
 
 ![The Prototype](images/cover.png)
 ![3 phase waveform](images/3phase.jpg)
