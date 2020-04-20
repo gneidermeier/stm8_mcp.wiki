@@ -92,6 +92,14 @@ Prototyping:
 - 4/14: finish wiring up another BB ckt ... waveforms look good. Took pics.
         Reconnect the "old" BB (the one where the caps blew) and it appears working coorectly.
 - 4/15: cleaning up funky 8-bit math. change over from 8Khz to 16kHz is easy now that I cleaned up a bit.
+        11000kV motor test ... get hot (too much voltage? this was from a heli 1S battery powered)
+        Got brave and spun up the "big" (1100kV) ... no smoke!
+- 4/20: get some scope traces of DIY ESC ... commutation is questionable but is it able to run up to xRPM OL.
+        Comparing to the "competitive analysis" and also revisiting Tosh. 120 Sq. Wv. Comm. ... 
+        Seems my OL takes all 6 steps together proportionately and the result does not match the OTS ESC.
+        No tach ... the fastest speed of DIY ESC OL before losing "sync", seems to be (by analysis of scope trace) 
+         the startup speed of the OTS!
+
 
 
 ![The Prototype](images/cover.png)
