@@ -96,10 +96,11 @@ Prototyping:
         Got brave and spun up the "big" (1100kV) ... no smoke!
 - 4/20: get some scope traces of DIY ESC ... commutation is questionable but is it able to run up to xRPM OL.
         Comparing to the "competitive analysis" and also revisiting Tosh. 120 Sq. Wv. Comm. ... 
-        Seems my OL takes all 6 steps together proportionately and the result does not match the OTS ESC.
+        Seems my OL result does not match the OTS ESC.
         No tach ... the fastest speed of DIY ESC OL before losing "sync", seems to be (by analysis of scope trace) 
          the startup speed of the OTS!
-
+- 4/22: probably needs rampup, I think my waveforms are phased correctly out of sync w/ motor results in motor 
+        actually turning too slow and heats up. 
 
 
 ![The Prototype](images/cover.png)
