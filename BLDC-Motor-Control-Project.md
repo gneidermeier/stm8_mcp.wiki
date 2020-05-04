@@ -101,6 +101,14 @@ Prototyping:
          the startup speed of the OTS!
 - 4/22: probably needs rampup, I think my waveforms are phased correctly out of sync w/ motor results in motor 
         actually turning too slow and heats up. 
+- 4/23: refactoring, rework CPU clock to 8Mhz and execute BLDC_step() from Timer1 which at least working as good as it did before.
+- 4/24: found a range of commutation time/rate for OL to try rampup. S/W needs a state emum. Inputs on PB are funky?
+- 4/27: getting another button on PORTE.  +/- to set speed  (OL only for now). Rampup algorithm. stop switch.
+- 4/28: tuning the ramp, ramp current, RPM up to match OTS ESC idle
+- 4/29: Motors Research
+- 4/30: slides
+- 5/ 1: documentation
+- 5/ 4: transition to closed-loop needs figured out - cleanup code.
 
 
 ![The Prototype](images/cover.png)
