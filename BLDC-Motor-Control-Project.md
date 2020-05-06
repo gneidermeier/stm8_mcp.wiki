@@ -12,8 +12,7 @@ Please see User manual [UM0834 Developing STM8S-DISCOVERY](https://www.st.com/re
 
 Prerequisite: 
 * Download STVD [STVD](https://www.st.com/en/development-tools/stvd-stm8.html)
-* Installed STVD 
-**  run the downloaded STVD installer 'sttoolset_pack42.exe'
+* Installed STVD - run the downloaded STVD installer 'sttoolset_pack42.exe'
 * Download COSMIC [STM8 C Compiler](https://www.cosmicsoftware.com/download_stm8_free.php)
 * Install Download COSMIC STM8 C Compiler and restart machine (to update PATH etc.)
 * Follow instructions to obtain and install free license for COSMIC STM8 C Compiler
@@ -42,7 +41,7 @@ BLDC motor controller [DIY design](https://simple-circuit.com/wp-content/uploads
 Prototyping:
 - "breadboard" ... current around 1 Amp motor unloaded.
 
-![3 phase waveform](images/3phase.jpg)
+![3 phase waveform](images/3phase.png)
 
 # Usage of STM8 Peripheral Library
 Follow instructions above to download and install STM8 Peripheral Library. 
