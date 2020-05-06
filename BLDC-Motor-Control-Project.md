@@ -37,11 +37,24 @@ git clone https://github.com/gneidermeier/stm8_mcp.git
 BLDC motor controller [DIY design](https://simple-circuit.com/wp-content/uploads/2018/02/arduino-sensorless-bldc-motor-controller-ir2101.png) 
  - based on MOSFET/IGBT driver IC (IR2104) and fairly standard application of 1/2 H-bridge driver (times 3 phases) employing bootstrap drive of hi-side N-channel FET
 
+![The Prototype](images/cover.png)
+
 Prototyping:
 - "breadboard" ... current around 1 Amp motor unloaded.
 
-![The Prototype](images/cover.png)
 ![3 phase waveform](images/3phase.jpg)
+
+# Usage of STM8 Peripheral Library
+Follow instructions above to download and install STM8 Peripheral Library. 
+The STM8 Peripheral Library is pretty light and used for convenience or where copied example code may have used it. 
+
+For convenience STM8S Peripheral Driver Library can be relative to the template project directory e.g.  
+_../Libraries/STM8S_StdPeriph_Driver_
+
+There are also some example projects included with STM8 Peripheral Library - included project files: 
+* ./Discover/STVD/Cosmic/Discover.stw
+* ./ADC/STVD/Cosmic/ADC.stw
+* ./PWM/STVD/Cosmic/PWM.stw
 
 # The PLAN
  - establish base support for timers, ADC, PWM, GPIO on MCU/platform see [MCP](https://github.com/gneidermeier/stm8_mcp). 
@@ -52,16 +65,3 @@ Prototyping:
    1) adjusts the DC of a 8Khz PWM
    2) adjusts rate of commutation for the 3 enables on each phase (/SD of IR2104) 
     manual adjustment of 2 pots to get a fixed  initial values of parameters to use at motor startup 
-
-
-# Usage of STM8 Peripheral Library
-Follow instructions above to download and install STM8 Peripheral Library
-The STM8 Peripheral Library is pretty light and used for convenience or where copied example code may have used it. 
-
-For convenience STM8S Peripheral Driver Library can be relative to the template project directory e.g.  
-_../Libraries/STM8S_StdPeriph_Driver_
-
-There are also some example projects included with STM8 Peripheral Library - included project files: 
-./Discover/STVD/Cosmic/Discover.stw
-./ADC/STVD/Cosmic/ADC.stw
-./PWM/STVD/Cosmic/PWM.stw
